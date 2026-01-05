@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "gsheet",
+ "data": {
+  "createdAt": "2025-04-23T07:29:10.327Z",
+  "updatedAt": "2025-08-12T13:14:11.642258Z",
+  "isDeleted": false,
+  "entityId": "fc483528-c1c6-4020-bbc5-f2c48d57aa50",
+  "name": "Incentive Sheet",
+  "isDemo": false,
+  "category": "third-party",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": false
+ }
+}

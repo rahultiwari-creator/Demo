@@ -1,0 +1,101 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-04-23T07:31:26.266Z",
+  "updatedAt": "2025-04-23T12:26:30.169Z",
+  "isDeleted": false,
+  "publishedAt": "2025-04-23T12:26:30.165Z",
+  "testedAt": "2025-04-23T12:26:18.895Z",
+  "entityId": "ea9a5395-7f46-4d2b-b6e9-e478d18dd54a",
+  "name": "Untitled",
+  "commitId": "commit-92c220e4-3f3a-4e30-876b-b72834112a4f",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.20",
+   "description": "alham",
+   "timeStamp": "2025-04-23T12:26:30.164Z"
+  },
+  "fields": {
+   "Account_Executive": {
+ "ColumnName": "B",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": "Rahul"
+},
+   "Incentive": {
+ "ColumnName": "D",
+ "DataType": "numeric",
+ "Order": 4,
+ "ExecutedValue": 2500
+},
+   "Qaurter": {
+ "ColumnName": "E",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": "Q1"
+},
+   "Revenue": {
+ "ColumnName": "C",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": 25000
+},
+   "User_Id": {
+ "ColumnName": "A",
+ "DataType": "numeric",
+ "Order": 1,
+ "ExecutedValue": 1
+},
+   "percentage": {
+ "ColumnName": "F",
+ "DataType": "numeric",
+ "Order": 6,
+ "ExecutedValue": 5
+}
+  },
+  "description": "",
+  "query": "",
+  "params": {
+   "file": {
+ "label": "Incenctive Nected",
+ "value": "1ync6bzRy9ETD-F580kT1tGHMH-12zZbbVupKOU9RznI"
+},
+   "hasHeader": true,
+   "isShared": false,
+   "sheet": {
+ "label": "Sheet1",
+ "value": 0
+}
+  },
+  "version": "0.30",
+  "connectorId": "fc483528-c1c6-4020-bbc5-f2c48d57aa50",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-92c220e4-3f3a-4e30-876b-b72834112a4f",
+   "entityType": "dataSet",
+   "entityId": "ea9a5395-7f46-4d2b-b6e9-e478d18dd54a",
+   "entityVersion": "0.30",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "fc483528-c1c6-4020-bbc5-f2c48d57aa50",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-23T12:23:16.52238Z",
+   "updatedAt": "2025-04-23T12:26:30.175575Z"
+  }
+ ]
+}

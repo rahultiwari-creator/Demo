@@ -1,0 +1,82 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-04-23T05:19:20.245Z",
+  "updatedAt": "2025-04-23T05:19:20.245Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "80639a90-80a5-4e6f-87fe-2ba6c3da8753",
+  "name": "Product_Recommendation_Dataset",
+  "commitId": "commit-48831315-bb81-4bce-9b72-d3e9a18762ab",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-04-23 05:19:20",
+   "timeStamp": "2025-04-23T05:19:20.245951009Z"
+  },
+  "fields": {
+   "browsing_history": {
+ "ColumnName": "browsing_history",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": null
+},
+   "customer_segment": {
+ "ColumnName": "customer_segment",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": null
+},
+   "id": {
+ "ColumnName": "id",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": null
+},
+   "preference_store": {
+ "ColumnName": "preference_store",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": null
+},
+   "purchase_history": {
+ "ColumnName": "purchase_history",
+ "DataType": "string",
+ "Order": 5,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "select * from customers_and_analytics.browsing_preferences;",
+  "params": null,
+  "version": "draft",
+  "connectorId": "424ba2f1-c0a8-4fe2-a1af-613242bfa68e",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-48831315-bb81-4bce-9b72-d3e9a18762ab",
+   "entityType": "dataSet",
+   "entityId": "80639a90-80a5-4e6f-87fe-2ba6c3da8753",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "424ba2f1-c0a8-4fe2-a1af-613242bfa68e",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-23T05:19:20.249752Z",
+   "updatedAt": "2025-04-23T05:19:20.249752Z"
+  }
+ ]
+}

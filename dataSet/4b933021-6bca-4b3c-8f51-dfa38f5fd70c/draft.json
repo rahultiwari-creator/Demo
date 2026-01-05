@@ -1,0 +1,76 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-04-23T05:18:34.712Z",
+  "updatedAt": "2025-04-23T05:18:34.712Z",
+  "isDeleted": false,
+  "publishedAt": "0001-01-01T00:00:00Z",
+  "testedAt": "0001-01-01T00:00:00Z",
+  "entityId": "4b933021-6bca-4b3c-8f51-dfa38f5fd70c",
+  "name": "Term_Insurance_Dataset",
+  "commitId": "commit-2462d072-97fc-4439-95a9-5820f2b7f667",
+  "status": "draft",
+  "lastVersion": "",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-04-23 05:18:34",
+   "timeStamp": "2025-04-23T05:18:34.712521146Z"
+  },
+  "fields": {
+   "age": {
+ "ColumnName": "age",
+ "DataType": "numeric",
+ "Order": 3,
+ "ExecutedValue": null
+},
+   "alcohol_tobacco_consumption": {
+ "ColumnName": "alcohol_tobacco_consumption",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": null
+},
+   "id": {
+ "ColumnName": "id",
+ "DataType": "numeric",
+ "Order": 1,
+ "ExecutedValue": null
+},
+   "pre_existing_diseases": {
+ "ColumnName": "pre_existing_diseases",
+ "DataType": "string",
+ "Order": 2,
+ "ExecutedValue": null
+}
+  },
+  "description": "",
+  "query": "SELECT\n    c.id,\n    c.age,\n    hd.alcohol_tobacco_consumption,\n    hd.pre_existing_diseases\nFROM\n    insurance.customers c\nJOIN\n    insurance.health_details hd ON c.id = hd.id;",
+  "params": null,
+  "version": "draft",
+  "connectorId": "424ba2f1-c0a8-4fe2-a1af-613242bfa68e",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "",
+   "dateFormat": ""
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-2462d072-97fc-4439-95a9-5820f2b7f667",
+   "entityType": "dataSet",
+   "entityId": "4b933021-6bca-4b3c-8f51-dfa38f5fd70c",
+   "entityVersion": "draft",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "424ba2f1-c0a8-4fe2-a1af-613242bfa68e",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-04-23T05:18:34.716466Z",
+   "updatedAt": "2025-04-23T05:18:34.716466Z"
+  }
+ ]
+}
